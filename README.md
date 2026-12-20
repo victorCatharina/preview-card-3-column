@@ -1,3 +1,8 @@
+<div align="center">
+
+ <img src="https://user-images.githubusercontent.com/96552476/163721306-452591f9-6525-4013-a135-5c56d0687990.png" width="700px"/>
+
+</div>
 
 # 🚗 3-Column Preview Card Component
 
